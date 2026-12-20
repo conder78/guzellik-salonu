@@ -1,0 +1,22 @@
+{
+  "surum": "0.2.6",
+  "tarih": "2026-12-20",
+  "degisiklikler": {
+    "tr": [
+      "Üst şeritte hâlâ örnek ad (\"Lâl Güzellik\") görünen kayıtlarda salon adı Ülkü Uğurlu Güzellik Salonu oldu. Yüklediğiniz logo yerinde kalır.",
+      "Ekranın sol üstünde görünen \"nullnull\" yazısı kaldırıldı."
+    ],
+    "en": [
+      "Records that still showed the sample name (\"Lâl Güzellik\") in the top bar now use Ülkü Uğurlu Güzellik Salonu. A logo you uploaded stays in place.",
+      "The stray \"nullnull\" text at the top left of the screen is gone."
+    ],
+    "de": [
+      "Datensätze, die oben noch den Beispielnamen („Lâl Güzellik“) zeigten, heißen jetzt Ülkü Uğurlu Güzellik Salonu. Ein hochgeladenes Logo bleibt erhalten.",
+      "Der überflüssige Text „nullnull“ oben links ist entfernt."
+    ],
+    "ar": [
+      "السجلات التي كانت تعرض الاسم التجريبي (\"Lâl Güzellik\") في الشريط العلوي أصبحت باسم Ülkü Uğurlu Güzellik Salonu. يبقى الشعار الذي رفعته كما هو.",
+      "أُزيل النص الزائد \"nullnull\" أعلى يسار الشاشة."
+    ]
+  }
+}

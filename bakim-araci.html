@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Bakım kimliği aracı</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.5}input,textarea,button,select{font:inherit;width:100%;box-sizing:border-box;margin:.25rem 0 .75rem;padding:.6rem}textarea{height:12rem}button{background:#B03A6F;color:#fff;border:0;border-radius:8px}.not{color:#555;font-size:.92em}</style>
+</head>
+<body>
+<select id="dil" aria-label="Dil / Language"><option value="tr">Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="ar">العربية</option></select>
+<h1 id="baslik"></h1>
+<section id="dene">
+<h2 id="d_baslik"></h2>
+<p id="d_aciklama"></p>
+<form id="d_form">
+<label><span id="d_e"></span><input id="d_p" type="password" autocomplete="current-password"></label>
+<button type="submit" id="d_dugme"></button>
+</form>
+<p id="d_ileti" role="alert"></p>
+</section>
+<hr>
+<h2 id="u_baslik"></h2>
+<p id="aciklama"></p>
+<form id="form">
+<label><span id="e1"></span><input id="p1" type="password" autocomplete="new-password"></label>
+<label><span id="e2"></span><input id="p2" type="password" autocomplete="new-password"></label>
+<button type="submit" id="uret"></button>
+</form>
+<p id="ileti" role="alert"></p>
+<textarea id="sonuc" readonly hidden></textarea>
+<button type="button" id="kopyala" hidden></button>
+<p class="not" id="not"></p>
+<script src="bakim.js"></script>
+<script src="bakim-araci.js"></script>
+</body>
+</html>
