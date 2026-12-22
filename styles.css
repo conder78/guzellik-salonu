@@ -208,3 +208,24 @@ img.kucukLogo { width: auto; max-width: 96px; height: 40px; border-radius: 8px; 
 .logoAlani { text-align: center; margin-bottom: .4rem; }
 .logoGorsel { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; border-radius: 14px; box-shadow: var(--golge); }
 .salonAdiBuyuk { margin: .5rem 0 0; font-weight: 700; color: var(--r1); }
+
+/* Onam (rıza) formu — 0.3.0 */
+.rizaForm .rfBaslik { text-align: center; font-size: 1.15rem; }
+.rfMetin { background: #f6f6f8; border-radius: 12px; padding: .6rem .9rem; margin: .5rem 0; font-size: .95rem; text-align: justify; }
+.rfMetin p { margin: .35rem 0; }
+.rfMetin .rfAltBaslik { font-weight: 700; margin-top: .8rem; text-align: start; }
+.rfSorular { padding-inline-start: 1.2rem; }
+.rfSoru { margin: .45rem 0; }
+.rfSoru .secenekler { margin: .25rem 0; }
+.rfSecim { border: 1.5px solid var(--cizgi); border-radius: 12px; padding: .5rem .8rem; margin: .6rem 0; }
+.radyo { display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .7rem; border: 1.5px solid var(--cizgi); border-radius: 12px; cursor: pointer; min-height: 44px; }
+.radyo input { width: 22px; height: 22px; min-height: 0; accent-color: var(--r1); flex: none; }
+.radyo:has(input:checked) { border-color: var(--r1); background: var(--r2); }
+.rizaForm .imza { height: 180px; }
+.onamPencere .rizaForm { padding-bottom: .5rem; }
+.onamSatir { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.onamAc { display: flex; flex-direction: column; align-items: flex-start; text-align: start; background: none; border: 0; padding: .3rem 0; cursor: pointer; min-height: 44px; }
+.metinKutusu.uzun { max-height: none; white-space: normal; }
+.rizaSayfasi #riza { max-width: 720px; margin: 0 auto; padding: .8rem .9rem 2rem; }
+.rizaUst { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: .3rem 0 .6rem; border-bottom: 1px solid var(--cizgi); }
+.rizaUst .rizaDil { width: auto; min-height: 40px; padding: .3rem .5rem; }

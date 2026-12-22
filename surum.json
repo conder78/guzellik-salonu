@@ -1,22 +1,26 @@
 {
-  "surum": "0.2.6",
-  "tarih": "2026-12-20",
+  "surum": "0.3.0",
+  "tarih": "2026-12-22",
   "degisiklikler": {
     "tr": [
-      "Üst şeritte hâlâ örnek ad (\"Lâl Güzellik\") görünen kayıtlarda salon adı Ülkü Uğurlu Güzellik Salonu oldu. Yüklediğiniz logo yerinde kalır.",
-      "Ekranın sol üstünde görünen \"nullnull\" yazısı kaldırıldı."
+      "Dijital onam formu: lazer epilasyon onam formu müşteriye salonda tablette parmakla imzalatılır ve müşteri kartına kaydedilir.",
+      "Telefona bağlantı: müşteri formu randevudan önce kendi telefonunda okuyup imzalar, şifreli yanıtı salona gönderir; salon \"Yanıtı içe aktar\" ile alır.",
+      "İmzalı formlar sonradan değiştirilemez, yazdırılabilir ya da PDF olarak kaydedilebilir. Form metinleri Ayarlar > Onam formları bölümünden düzenlenir."
     ],
     "en": [
-      "Records that still showed the sample name (\"Lâl Güzellik\") in the top bar now use Ülkü Uğurlu Güzellik Salonu. A logo you uploaded stays in place.",
-      "The stray \"nullnull\" text at the top left of the screen is gone."
+      "Digital consent form: the client signs the laser hair removal consent form with a finger on a tablet in the salon and it is saved to the client card.",
+      "Link to phone: the client reads and signs the form on their own phone before the appointment and sends the encrypted reply to the salon; the salon brings it in with \"Import reply\".",
+      "Signed forms cannot be changed afterwards and can be printed or saved as PDF. Form texts are edited under Settings > Consent forms."
     ],
     "de": [
-      "Datensätze, die oben noch den Beispielnamen („Lâl Güzellik“) zeigten, heißen jetzt Ülkü Uğurlu Güzellik Salonu. Ein hochgeladenes Logo bleibt erhalten.",
-      "Der überflüssige Text „nullnull“ oben links ist entfernt."
+      "Digitales Einwilligungsformular: Die Kundin unterschreibt das Formular zur Laser-Haarentfernung im Salon mit dem Finger auf dem Tablet; es wird in der Kundenkarte gespeichert.",
+      "Link aufs Handy: Die Kundin liest und unterschreibt das Formular vor dem Termin auf dem eigenen Handy und schickt die verschlüsselte Antwort an den Salon; der Salon übernimmt sie mit „Antwort importieren“.",
+      "Unterschriebene Formulare lassen sich nachträglich nicht ändern und können gedruckt oder als PDF gespeichert werden. Die Formulartexte bearbeiten Sie unter Einstellungen > Einwilligungsformulare."
     ],
     "ar": [
-      "السجلات التي كانت تعرض الاسم التجريبي (\"Lâl Güzellik\") في الشريط العلوي أصبحت باسم Ülkü Uğurlu Güzellik Salonu. يبقى الشعار الذي رفعته كما هو.",
-      "أُزيل النص الزائد \"nullnull\" أعلى يسار الشاشة."
+      "نموذج موافقة رقمي: توقّع العميلة نموذج الموافقة على إزالة الشعر بالليزر بإصبعها على جهاز لوحي في الصالون ويُحفظ في بطاقتها.",
+      "رابط إلى الهاتف: تقرأ العميلة النموذج وتوقّعه على هاتفها قبل الموعد وترسل الرد المشفّر إلى الصالون، ويستورده الصالون عبر \"استيراد الرد\".",
+      "لا يمكن تعديل النماذج الموقعة لاحقًا، ويمكن طباعتها أو حفظها بصيغة PDF. تُعدَّل نصوص النماذج من الإعدادات > نماذج الموافقة."
     ]
   }
 }
