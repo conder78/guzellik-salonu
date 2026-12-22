@@ -24,6 +24,7 @@ Program bir web uygulamasıdır (PWA); Android, iPhone ve bilgisayarda aynı dos
 - **Telefonda:** "Şifreli yedeği Drive'a gönder" → paylaş menüsünde Drive → klasör seçilir.
 - **Bilgisayarda (Chrome/Edge):** Google Drive masaüstü uygulaması kurulur, "Klasör seç" ile Drive klasörü bir kez seçilir. Program her değişiklikten en geç 30 saniye sonra `salon-yedek.gsys` dosyasını ve günlük bir kopyasını oraya yazar.
 - Yedek dosyası baştan sona şifrelidir; Google onu okuyamaz. Açmak için kurtarma anahtarı gerekir.
+- **Otomatik bulut yedeği (0.3.2):** kayıtlar internet yokken cihazda şifreli bekler; internet gelir gelmez salon sahibinin Google Drive'ındaki "Salon Yedek" klasörüne kendiliğinden şifreli gider (telefon, tablet, bilgisayar). Alıcı, sahibinin kendi Google hesabında çalışan küçük bir Google Apps Script betiğidir; betik ve kurulum adımları yazılım sağlayıcısından alınır. Programda sağ üstteki bulut rozeti > Kurulum: betik adresi (`https://script.google.com/macros/s/…/exec`) ve erişim anahtarı girilir (yönetici parolası sorulur), her cihazda bir kez. Rozet son yedek zamanını, bekleyen değişikliği ve hatayı gösterir. Drive'da her cihaz için `salon-yedek-<cihaz>.gsys` ve günlük kopyalar oluşur; 30 günden eski günlük kopyalar Drive çöp kutusuna gider.
 - **Yeni telefona kurulum:** ilk ekranda "Yedekten kur (yeni telefon)" → Drive'dan indirilen `.gsys` dosyası + kurtarma anahtarı + yeni yönetici parolası.
 
 ## Güvenlik katmanı

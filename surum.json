@@ -1,30 +1,22 @@
 {
-  "surum": "0.3.1",
+  "surum": "0.3.2",
   "tarih": "2026-12-22",
   "degisiklikler": {
     "tr": [
-      "Dijital onam formu: lazer epilasyon onam formu müşteriye salonda tablette parmakla imzalatılır ve müşteri kartına kaydedilir.",
-      "Telefona bağlantı: müşteri formu randevudan önce kendi telefonunda okuyup imzalar, şifreli yanıtı salona gönderir; salon \"Yanıtı içe aktar\" ile alır.",
-      "İmzalı formlar sonradan değiştirilemez, yazdırılabilir ya da PDF olarak kaydedilebilir. Form metinleri Ayarlar > Onam formları bölümünden düzenlenir.",
-      "Güncelleme bildiriminde yenilikler listesi artık açık görünür."
+      "Otomatik bulut yedeği: kayıtlar internet yokken bu cihazda şifreli durur; internet gelir gelmez Google Drive'a kendiliğinden şifreli yedeklenir. Düğmeye basmanız gerekmez.",
+      "Sağ üstteki bulut rozeti son yedek zamanını, bekleyen değişikliği ve olası hatayı gösterir. Kurulum yönetici parolasıyla, her cihazda bir kez yapılır."
     ],
     "en": [
-      "Digital consent form: the client signs the laser hair removal consent form with a finger on a tablet in the salon and it is saved to the client card.",
-      "Link to phone: the client reads and signs the form on their own phone before the appointment and sends the encrypted reply to the salon; the salon brings it in with \"Import reply\".",
-      "Signed forms cannot be changed afterwards and can be printed or saved as PDF. Form texts are edited under Settings > Consent forms.",
-      "The list of changes in the update notice is now shown open."
+      "Automatic cloud backup: records stay encrypted on this device while there is no internet and are backed up encrypted to Google Drive as soon as the internet is back. No button to press.",
+      "The cloud badge at the top right shows the last backup time, unsent changes and any error. Setup needs the manager password, once on each device."
     ],
     "de": [
-      "Digitales Einwilligungsformular: Die Kundin unterschreibt das Formular zur Laser-Haarentfernung im Salon mit dem Finger auf dem Tablet; es wird in der Kundenkarte gespeichert.",
-      "Link aufs Handy: Die Kundin liest und unterschreibt das Formular vor dem Termin auf dem eigenen Handy und schickt die verschlüsselte Antwort an den Salon; der Salon übernimmt sie mit „Antwort importieren“.",
-      "Unterschriebene Formulare lassen sich nachträglich nicht ändern und können gedruckt oder als PDF gespeichert werden. Die Formulartexte bearbeiten Sie unter Einstellungen > Einwilligungsformulare.",
-      "Die Liste der Neuerungen in der Update-Meldung ist jetzt sofort sichtbar."
+      "Automatische Cloud-Sicherung: Ohne Internet bleiben die Daten verschlüsselt auf diesem Gerät und werden verschlüsselt in Google Drive gesichert, sobald Internet da ist. Kein Tastendruck nötig.",
+      "Das Wolken-Symbol oben rechts zeigt die letzte Sicherung, nicht gesendete Änderungen und Fehler. Die Einrichtung erfolgt mit dem Verwaltungspasswort, einmal pro Gerät."
     ],
     "ar": [
-      "نموذج موافقة رقمي: توقّع العميلة نموذج الموافقة على إزالة الشعر بالليزر بإصبعها على جهاز لوحي في الصالون ويُحفظ في بطاقتها.",
-      "رابط إلى الهاتف: تقرأ العميلة النموذج وتوقّعه على هاتفها قبل الموعد وترسل الرد المشفّر إلى الصالون، ويستورده الصالون عبر \"استيراد الرد\".",
-      "لا يمكن تعديل النماذج الموقعة لاحقًا، ويمكن طباعتها أو حفظها بصيغة PDF. تُعدَّل نصوص النماذج من الإعدادات > نماذج الموافقة.",
-      "تظهر قائمة المستجدات في إشعار التحديث مفتوحة الآن."
+      "نسخ احتياطي سحابي تلقائي: تبقى السجلات مشفّرة على هذا الجهاز عند انقطاع الإنترنت، وتُنسَخ مشفّرة إلى Google Drive فور عودته. لا حاجة للضغط على أي زر.",
+      "تعرض شارة السحابة أعلى اليمين وقت آخر نسخة والتغييرات غير المرسلة وأي خطأ. يتم الإعداد بكلمة مرور المدير مرة واحدة على كل جهاز."
     ]
   }
 }
