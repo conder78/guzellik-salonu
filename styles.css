@@ -229,3 +229,4 @@ img.kucukLogo { width: auto; max-width: 96px; height: 40px; border-radius: 8px; 
 .rizaSayfasi #riza { max-width: 720px; margin: 0 auto; padding: .8rem .9rem 2rem; }
 .rizaUst { display: flex; justify-content: space-between; align-items: center; gap: .6rem; padding: .3rem 0 .6rem; border-bottom: 1px solid var(--cizgi); }
 .rizaUst .rizaDil { width: auto; min-height: 40px; padding: .3rem .5rem; }
+[hidden] { display: none !important; }
